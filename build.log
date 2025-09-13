@@ -1,0 +1,117 @@
+
+> crosslaunch@1.0.0 build C:\Users\chris\OneDrive\Documentos\CrossLaunch_Project_Backup
+> turbo build
+
+• Packages in scope: @crosslaunch/core, @crosslaunch/supabase, @crosslaunch/ui, @crosslaunch/web
+• Running build in 4 packages
+• Remote caching disabled
+@crosslaunch/supabase:build: cache miss, executing d51918b724f1fe9c
+@crosslaunch/ui:build: cache miss, executing 17522cf45b374dd4
+@crosslaunch/core:build: cache miss, executing 6a1a70593de6b04e
+@crosslaunch/ui:build: 
+@crosslaunch/ui:build: > @crosslaunch/ui@0.0.0 build C:\Users\chris\OneDrive\Documentos\CrossLaunch_Project_Backup\packages\ui
+@crosslaunch/ui:build: > tsup
+@crosslaunch/ui:build: 
+@crosslaunch/core:build: 
+@crosslaunch/core:build: > @crosslaunch/core@0.0.0 build C:\Users\chris\OneDrive\Documentos\CrossLaunch_Project_Backup\packages\core
+@crosslaunch/core:build: > tsup
+@crosslaunch/core:build: 
+@crosslaunch/supabase:build: 
+@crosslaunch/supabase:build: > @crosslaunch/supabase@0.0.0 build C:\Users\chris\OneDrive\Documentos\CrossLaunch_Project_Backup\packages\supabase
+@crosslaunch/supabase:build: > tsup
+@crosslaunch/supabase:build: 
+@crosslaunch/core:build: [34mCLI[39m Building entry: src/index.ts
+@crosslaunch/core:build: [34mCLI[39m Using tsconfig: tsconfig.json
+@crosslaunch/core:build: [34mCLI[39m tsup v8.5.0
+@crosslaunch/core:build: [34mCLI[39m Using tsup config: C:\Users\chris\OneDrive\Documentos\CrossLaunch_Project_Backup\packages\core\tsup.config.ts
+@crosslaunch/core:build: [34mCLI[39m Target: es2022
+@crosslaunch/supabase:build: [34mCLI[39m Building entry: src/index.ts
+@crosslaunch/ui:build: [34mCLI[39m Building entry: src/index.ts
+@crosslaunch/supabase:build: [34mCLI[39m Using tsconfig: tsconfig.json
+@crosslaunch/supabase:build: [34mCLI[39m tsup v8.5.0
+@crosslaunch/supabase:build: [34mCLI[39m Using tsup config: C:\Users\chris\OneDrive\Documentos\CrossLaunch_Project_Backup\packages\supabase\tsup.config.ts
+@crosslaunch/ui:build: [34mCLI[39m Using tsconfig: tsconfig.json
+@crosslaunch/ui:build: [34mCLI[39m tsup v8.5.0
+@crosslaunch/ui:build: [34mCLI[39m Using tsup config: C:\Users\chris\OneDrive\Documentos\CrossLaunch_Project_Backup\packages\ui\tsup.config.ts
+@crosslaunch/core:build: [34mCLI[39m Cleaning output folder
+@crosslaunch/core:build: [34mCJS[39m Build start
+@crosslaunch/core:build: [34mESM[39m Build start
+@crosslaunch/ui:build: [34mCLI[39m Target: es2022
+@crosslaunch/supabase:build: [34mCLI[39m Target: es2022
+@crosslaunch/supabase:build: [34mCLI[39m Cleaning output folder
+@crosslaunch/ui:build: [34mCLI[39m Cleaning output folder
+@crosslaunch/supabase:build: [34mCJS[39m Build start
+@crosslaunch/supabase:build: [34mESM[39m Build start
+@crosslaunch/ui:build: [34mCJS[39m Build start
+@crosslaunch/ui:build: [34mESM[39m Build start
+@crosslaunch/supabase:build: [32mESM[39m [1mdist\index.mjs     [22m[32m2.19 KB[39m
+@crosslaunch/supabase:build: [32mESM[39m [1mdist\index.mjs.map [22m[32m5.75 KB[39m
+@crosslaunch/supabase:build: [32mESM[39m ⚡️ Build success in 180ms
+@crosslaunch/supabase:build: [32mCJS[39m [1mdist\index.js     [22m[32m2.44 KB[39m
+@crosslaunch/supabase:build: [32mCJS[39m [1mdist\index.js.map [22m[32m5.77 KB[39m
+@crosslaunch/supabase:build: [32mCJS[39m ⚡️ Build success in 181ms
+@crosslaunch/ui:build: [32mESM[39m [1mdist\index.mjs     [22m[32m2.45 KB[39m
+@crosslaunch/ui:build: [32mESM[39m [1mdist\index.mjs.map [22m[32m4.49 KB[39m
+@crosslaunch/ui:build: [32mESM[39m ⚡️ Build success in 194ms
+@crosslaunch/ui:build: [32mCJS[39m [1mdist\index.js     [22m[32m3.10 KB[39m
+@crosslaunch/ui:build: [32mCJS[39m [1mdist\index.js.map [22m[32m4.56 KB[39m
+@crosslaunch/ui:build: [32mCJS[39m ⚡️ Build success in 194ms
+@crosslaunch/core:build: [32mCJS[39m [1mdist\index.js     [22m[32m7.39 KB[39m
+@crosslaunch/core:build: [32mCJS[39m [1mdist\index.js.map [22m[32m15.03 KB[39m
+@crosslaunch/core:build: [32mCJS[39m ⚡️ Build success in 253ms
+@crosslaunch/core:build: [32mESM[39m [1mdist\index.mjs     [22m[32m6.59 KB[39m
+@crosslaunch/core:build: [32mESM[39m [1mdist\index.mjs.map [22m[32m14.90 KB[39m
+@crosslaunch/core:build: [32mESM[39m ⚡️ Build success in 254ms
+@crosslaunch/ui:build: [34mDTS[39m Build start
+@crosslaunch/supabase:build: [34mDTS[39m Build start
+@crosslaunch/core:build: [34mDTS[39m Build start
+@crosslaunch/supabase:build: [32mDTS[39m ⚡️ Build success in 2529ms
+@crosslaunch/supabase:build: [32mDTS[39m [1mdist\index.d.ts  [22m[32m4.70 KB[39m
+@crosslaunch/supabase:build: [32mDTS[39m [1mdist\index.d.mts [22m[32m4.70 KB[39m
+@crosslaunch/ui:build: [32mDTS[39m ⚡️ Build success in 2715ms
+@crosslaunch/ui:build: [32mDTS[39m [1mdist\index.d.ts  [22m[32m1007.00 B[39m
+@crosslaunch/ui:build: [32mDTS[39m [1mdist\index.d.mts [22m[32m1007.00 B[39m
+@crosslaunch/core:build: [32mDTS[39m ⚡️ Build success in 3085ms
+@crosslaunch/core:build: [32mDTS[39m [1mdist\index.d.ts  [22m[32m7.91 KB[39m
+@crosslaunch/core:build: [32mDTS[39m [1mdist\index.d.mts [22m[32m7.91 KB[39m
+@crosslaunch/web:build: cache miss, executing 172e26713823ab4e
+@crosslaunch/web:build: 
+@crosslaunch/web:build: > @crosslaunch/web@1.0.0 build C:\Users\chris\OneDrive\Documentos\CrossLaunch_Project_Backup\apps\web
+@crosslaunch/web:build: > next build
+@crosslaunch/web:build: 
+@crosslaunch/web:build:  ⚠ Invalid next.config.js options detected: 
+@crosslaunch/web:build:  ⚠     Unrecognized key(s) in object: 'appDir' at "experimental"
+@crosslaunch/web:build:  ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+@crosslaunch/web:build:   ▲ Next.js 14.2.32
+@crosslaunch/web:build: 
+@crosslaunch/web:build:    Creating an optimized production build ...
+@crosslaunch/web:build:  ✓ Compiled successfully
+@crosslaunch/web:build:    Linting and checking validity of types ...
+@crosslaunch/web:build: 
+@crosslaunch/web:build:  ⚠ The Next.js plugin was not detected in your ESLint configuration. See https://nextjs.org/docs/basic-features/eslint#migrating-existing-config
+@crosslaunch/web:build:    Collecting page data ...
+@crosslaunch/web:build:    Generating static pages (0/5) ...
+@crosslaunch/web:build:    Generating static pages (1/5) 
+@crosslaunch/web:build:    Generating static pages (2/5) 
+@crosslaunch/web:build:    Generating static pages (3/5) 
+@crosslaunch/web:build:  ✓ Generating static pages (5/5)
+@crosslaunch/web:build:    Finalizing page optimization ...
+@crosslaunch/web:build:    Collecting build traces ...
+@crosslaunch/web:build: 
+@crosslaunch/web:build: Route (app)                              Size     First Load JS
+@crosslaunch/web:build: ┌ ○ /                                    138 B          87.3 kB
+@crosslaunch/web:build: ├ ○ /_not-found                          870 B            88 kB
+@crosslaunch/web:build: └ ○ /auth/login                          18.6 kB         106 kB
+@crosslaunch/web:build: + First Load JS shared by all            87.1 kB
+@crosslaunch/web:build:   ├ chunks/102-1ec85ab98e5cfbf9.js       31.6 kB
+@crosslaunch/web:build:   ├ chunks/2fd790f8-04571d447a8fc950.js  53.6 kB
+@crosslaunch/web:build:   └ other shared chunks (total)          1.89 kB
+@crosslaunch/web:build: 
+@crosslaunch/web:build: 
+@crosslaunch/web:build: ○  (Static)  prerendered as static content
+@crosslaunch/web:build: 
+
+ Tasks:    4 successful, 4 total
+Cached:    0 cached, 4 total
+  Time:    26.133s 
+

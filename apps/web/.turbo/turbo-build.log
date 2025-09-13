@@ -1,0 +1,35 @@
+
+> @crosslaunch/web@1.0.0 build C:\Users\chris\OneDrive\Documentos\CrossLaunch_Project_Backup\apps\web
+> next build
+
+ ⚠ Invalid next.config.js options detected: 
+ ⚠     Unrecognized key(s) in object: 'appDir' at "experimental"
+ ⚠ See more info here: https://nextjs.org/docs/messages/invalid-next-config
+  ▲ Next.js 14.2.32
+
+   Creating an optimized production build ...
+ ✓ Compiled successfully
+   Linting and checking validity of types ...
+
+ ⚠ The Next.js plugin was not detected in your ESLint configuration. See https://nextjs.org/docs/basic-features/eslint#migrating-existing-config
+   Collecting page data ...
+   Generating static pages (0/5) ...
+   Generating static pages (1/5) 
+   Generating static pages (2/5) 
+   Generating static pages (3/5) 
+ ✓ Generating static pages (5/5)
+   Finalizing page optimization ...
+   Collecting build traces ...
+
+Route (app)                              Size     First Load JS
+┌ ○ /                                    138 B          87.3 kB
+├ ○ /_not-found                          870 B            88 kB
+└ ○ /auth/login                          18.6 kB         106 kB
++ First Load JS shared by all            87.1 kB
+  ├ chunks/102-1ec85ab98e5cfbf9.js       31.6 kB
+  ├ chunks/2fd790f8-04571d447a8fc950.js  53.6 kB
+  └ other shared chunks (total)          1.89 kB
+
+
+○  (Static)  prerendered as static content
+
